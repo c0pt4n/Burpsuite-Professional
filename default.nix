@@ -7,11 +7,11 @@
   makeDesktopItem,
   unzip,
 }: let
-  version = "2026.11.3";
+  version = "2026.12.3";
 
   productName = "desktop";
   productDesktop = "BurpSuite Professional";
-  burpHash = "sha256-IoTXM3vA0/EYkJQZdyCvaKAT2qtknALaR2VZrywcrsI";
+  burpHash = "sha256-RVUNCDySY4RCgy6uMB8Hz5YGfwOs0sz+WEHJam6xMug=";
 
   burpSrc = fetchurl {
     name = "burpsuite.jar";

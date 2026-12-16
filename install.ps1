@@ -30,7 +30,7 @@ if (!($jre8)){
 
 # Download Burpsuite Professional
 Write-Host "Downloading Burp Suite Professional Latest..."
-$version = "2026"
+$version = "2026.12.3"
 # Invoke-WebRequest -Uri "https://portswigger.net/burp/releases/download?product=pro&version=$version&type=Jar" `
 #   -OutFile "burpsuite_pro_v$version.jar"
 Invoke-WebRequest -Uri "https://portswigger.net/burp/releases/download?product=pro&type=Jar" `

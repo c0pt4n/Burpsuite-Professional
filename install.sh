@@ -11,8 +11,9 @@ cd Burpsuite-Professional
 
 # Download Burpsuite Professional
 echo "Downloading Burp Suite Professional Latest..."
-version=2026
-wget -O burpsuite_pro_v$version.jar https://github.com/c0pt4n/Burpsuite-Professional/releases/download/burpsuite-pro/burpsuite_pro_v$version.jar
+version=2026.12.3
+productName=desktop
+wget -O burpsuite_pro_v$version.jar https://portswigger.net/burp/releases/download?product=${productName}&version=${version}&type=Jar
 
 # Execute Key Generator
 echo "Starting Key loader.jar..."
